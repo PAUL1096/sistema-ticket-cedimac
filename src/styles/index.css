@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 font-sans;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-600 text-white px-4 py-2 rounded-lg hover:bg-primary-700
+           transition-colors duration-200 font-medium text-sm disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300
+           transition-colors duration-200 font-medium text-sm;
+  }
+  .btn-danger {
+    @apply bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700
+           transition-colors duration-200 font-medium text-sm;
+  }
+  .btn-success {
+    @apply bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700
+           transition-colors duration-200 font-medium text-sm;
+  }
+  .input-field {
+    @apply w-full border border-gray-300 rounded-lg px-3 py-2 text-sm
+           focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent;
+  }
+  .select-field {
+    @apply w-full border border-gray-300 rounded-lg px-3 py-2 text-sm bg-white
+           focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent;
+  }
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-gray-200 p-6;
+  }
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+  .badge-pendiente { @apply bg-yellow-100 text-yellow-800; }
+  .badge-en_proceso { @apply bg-blue-100 text-blue-800; }
+  .badge-resuelto { @apply bg-green-100 text-green-800; }
+  .badge-derivado { @apply bg-purple-100 text-purple-800; }
+  .badge-baja { @apply bg-gray-100 text-gray-600; }
+  .badge-media { @apply bg-orange-100 text-orange-700; }
+  .badge-alta { @apply bg-red-100 text-red-700; }
+}
